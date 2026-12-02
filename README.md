@@ -35,7 +35,7 @@ available on [PyPI][pypi].
 [![HACS Custom][hacs-badge]][hacs]
 
 1. Open HACS Settings and add this repository
-   (<https://github.com/jhansche/ha-birdbuddy/>) as a Custom Repository
+   (<https://github.com/screamnAbdab/ha-birdbuddy/>) as a Custom Repository
    (use **Integration** as the category).
 2. The `Bird Buddy` page should automatically load (or find it in the
    HACS Store)
@@ -251,7 +251,7 @@ Released under the [MIT No Attribution License](LICENSE).
 [config-flow-badge]: https://my.home-assistant.io/badges/config_flow_start.svg
 [hacs]: https://github.com/hacs/integration
 [hacs-badge]: https://img.shields.io/badge/HACS-Custom-41BDF5.svg
-[hacs-repo]: https://my.home-assistant.io/redirect/hacs_repository/?category=Integration&repository=ha-birdbuddy&owner=jhansche
+[hacs-repo]: https://my.home-assistant.io/redirect/hacs_repository/?category=Integration&repository=ha-birdbuddy&owner=screamnAbdab
 [hacs-repo-badge]: https://my.home-assistant.io/badges/hacs_repository.svg
 [license-shield]: https://img.shields.io/github/license/jhansche/ha-birdbuddy.svg?style=for-the-badge
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026?style=for-the-badge
