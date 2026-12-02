@@ -2,7 +2,7 @@ blueprint:
   name: Collect Bird Buddy Postcard
   description: Collect a Bird Buddy Postcard when a bird visits the feeder.
   domain: automation
-  source_url: https://github.com/jhansche/ha-birdbuddy/blob/main/custom_components/birdbuddy/blueprints/collect_postcard.yaml
+  source_url: https://github.com/screamnAbdab/ha-birdbuddy/blob/main/custom_components/birdbuddy/blueprints/collect_postcard.yaml
   author: Joe Hansche
   input:
     feeder_device:

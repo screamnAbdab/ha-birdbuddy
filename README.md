@@ -189,7 +189,7 @@ or go to **Settings** > **Automations & Scenes** > **Blueprints**, click
 the **Import Blueprint** button, and enter this URL:
 
 ```text
-https://github.com/jhansche/ha-birdbuddy/blob/main/custom_components/birdbuddy/blueprints/collect_postcard.yaml
+https://github.com/screamnAbdab/ha-birdbuddy/blob/main/custom_components/birdbuddy/blueprints/collect_postcard.yaml
 ```
 
 After the Blueprint has been imported, you still need to
@@ -243,7 +243,7 @@ Released under the [MIT No Attribution License](LICENSE).
 
 [birdbuddy]: https://mybirdbuddy.com/
 [blueprint-automations]: https://www.home-assistant.io/docs/automation/using_blueprints/#blueprint-automations
-[blueprint-import]: https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fjhansche%2Fha-birdbuddy%2Fblob%2Fmain%2Fcustom_components%2Fbirdbuddy%2Fblueprints%2Fcollect_postcard.yaml
+[blueprint-import]: https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FscreamnAbdab%2Fha-birdbuddy%2Fblob%2Fmain%2Fcustom_components%2Fbirdbuddy%2Fblueprints%2Fcollect_postcard.yaml
 [blueprint-import-badge]: https://my.home-assistant.io/badges/blueprint_import.svg
 [build-status]: https://github.com/jhansche/ha-birdbuddy/actions/workflows/pythonpackage.yaml?query=branch%3Amain
 [build-status-shield]: https://img.shields.io/github/actions/workflow/status/jhansche/ha-birdbuddy/pythonpackage.yaml?branch=main&style=for-the-badge
